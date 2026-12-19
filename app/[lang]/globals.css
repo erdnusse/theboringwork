@@ -226,6 +226,12 @@
   }
 }
 
+/* Real estate page: large outlined numbers */
+.text-outline {
+  -webkit-text-fill-color: transparent;
+  -webkit-text-stroke: 1.5px currentColor;
+}
+
 /* Animation helpers still used by the loading spinner and the dashboard */
 @keyframes fade-in {
   from {

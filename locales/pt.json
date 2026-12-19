@@ -298,7 +298,13 @@
   "realestate_band_link": "Temos uma página para promotores, agências e consultores.",
   "realestate_eyebrow": "Imobiliário",
   "realestate_title": "Conhecemos o negócio dos dois lados.",
+  "realestate_title_pre": "Conhecemos o negócio dos ",
+  "realestate_title_word": "dois lados",
+  "realestate_title_post": ".",
   "realestate_intro": "Conhecemos o lado do promotor e o lado da agência. Sabemos o que cada um precisa do outro e onde os processos costumam falhar. Trabalhamos desde 2017 com promotores, agências e consultores.",
+  "realestate_side_offer1": "O lado do promotor",
+  "realestate_side_offer2": "O lado da agência",
+  "realestate_photo_alt": "Interior de uma casa renovada, com sala e mesa de jantar",
 
   "cta_talk_to_us": "Fale connosco",
   "nav_home": "Início",

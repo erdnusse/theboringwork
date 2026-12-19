@@ -40,11 +40,29 @@ export default function HomePage() {
           <div className="grid gap-6 md:grid-cols-2">
             {BUSINESS_SERVICES.map((service, index) => (
               <Reveal key={service.id} delay={index * 80}>
-              <article className="surface-card h-full p-8 md:p-10">
-                <p className="font-display text-lg font-bold text-primary">{String(index + 1).padStart(2, "0")}</p>
-                <h2 className="mt-6 text-card-title">{t(`services_biz_${service.id}_title`)}</h2>
+              <Link
+                href={`/${lang}/services`}
+                className="group surface-card flex h-full flex-col p-8 transition-transform duration-300 hover:-translate-y-1 md:p-10"
+              >
+                <span className="flex items-start justify-between gap-6">
+                  <span
+                    className="text-outline font-display text-[clamp(4rem,7vw,5.5rem)] font-bold leading-[0.85] tracking-[-0.04em] text-primary"
+                    aria-hidden="true"
+                  >
+                    {String(index + 1).padStart(2, "0")}
+                  </span>
+                  <span
+                    className="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-300 group-hover:bg-lime group-hover:text-lime-foreground"
+                    aria-hidden="true"
+                  >
+                    <ArrowUpRight className="size-5" />
+                  </span>
+                </span>
+                <h2 className="mt-8 text-card-title transition-colors duration-300 group-hover:text-primary">
+                  {t(`services_biz_${service.id}_title`)}
+                </h2>
                 <p className="mt-4 text-ink-soft">{t(`services_biz_${service.id}_summary`)}</p>
-              </article>
+              </Link>
               </Reveal>
             ))}
           </div>

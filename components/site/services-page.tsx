@@ -26,16 +26,30 @@ type OfferItem = { readonly id: string; readonly includes: number }
 
 // Cards with "Para quem" and "Inclui"
 export function OfferCards({ items, prefix }: { items: readonly OfferItem[]; prefix: string }) {
-  const { t } = useTranslation()
+  const { t, lang } = useTranslation()
 
   return (
     <section className="section-light page-section">
       <div className="mx-auto grid max-w-site gap-6 px-page md:grid-cols-2">
         {items.map((offer, index) => (
           <Reveal key={offer.id} delay={index * 80}>
-          <article className="surface-card h-full p-8 md:p-10">
-            <p className="font-display text-lg font-bold text-primary">{String(index + 1).padStart(2, "0")}</p>
-            <h2 className="mt-6 text-card-title">{t(`${prefix}_${offer.id}_title`)}</h2>
+          <article className="group surface-card h-full p-8 md:p-10">
+            <div className="flex items-start justify-between gap-6">
+              <p
+                className="text-outline font-display text-[clamp(4rem,7vw,5.5rem)] font-bold leading-[0.85] tracking-[-0.04em] text-primary"
+                aria-hidden="true"
+              >
+                {String(index + 1).padStart(2, "0")}
+              </p>
+              <Link
+                href={`/${lang}/contact`}
+                aria-label={t("cta_talk_to_us")}
+                className="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-300 hover:bg-lime hover:text-lime-foreground group-hover:bg-lime group-hover:text-lime-foreground"
+              >
+                <ArrowUpRight className="size-5" aria-hidden="true" />
+              </Link>
+            </div>
+            <h2 className="mt-8 text-card-title">{t(`${prefix}_${offer.id}_title`)}</h2>
             <p className="eyebrow eyebrow-dark mt-8">{t("services_lv_who_label")}</p>
             <p className="mt-3 text-ink-soft">{t(`${prefix}_${offer.id}_who`)}</p>
             <p className="eyebrow eyebrow-dark mt-8">{t("services_lv_includes_label")}</p>

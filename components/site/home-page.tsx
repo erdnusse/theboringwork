@@ -78,23 +78,29 @@ export default function HomePage() {
           <div>
             <p className="eyebrow eyebrow-dark">{t("home_lv_founder_eyebrow")}</p>
             <blockquote className="mt-6 text-quote">{t("home_lv_founder_quote")}</blockquote>
-            <div className="mt-10 border-t border-line pt-6">
-              <p className="font-display text-xl font-bold tracking-[-0.02em]">Rita Barrela</p>
-              <p className="text-ink-soft">{t("home_lv_founder_role")}</p>
-              <Button asChild size="lg" className="mt-8">
+            <div className="mt-10 border-t border-line pt-8">
+              <Button asChild size="lg">
                 <Link href={`/${lang}/contact`}>
                   {t("cta_talk_to_us")} <ArrowUpRight aria-hidden="true" />
                 </Link>
               </Button>
             </div>
           </div>
-          <Image
-            src="/images/rita-barrela.jpg"
-            alt={t("home_lv_founder_alt")}
-            width={800}
-            height={1067}
-            className="photo aspect-[3/4] w-full"
-          />
+          <div className="relative mb-6 md:mb-0">
+            <Image
+              src="/images/rita-barrela.jpg"
+              alt={t("home_lv_founder_alt")}
+              width={800}
+              height={1067}
+              className="photo aspect-[3/4] w-full"
+            />
+            <Reveal className="absolute -bottom-6 left-6 right-6 md:-left-10 md:right-auto" delay={200}>
+              <div className="rounded-[18px] bg-lime px-6 py-4 text-lime-foreground shadow-lg">
+                <p className="font-display text-lg font-bold tracking-[-0.02em]">Rita Barrela</p>
+                <p className="text-sm">{t("home_lv_founder_role")}</p>
+              </div>
+            </Reveal>
+          </div>
         </div>
       </section>
     </main>

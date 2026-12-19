@@ -5,8 +5,9 @@ import Link from "next/link"
 import { ArrowUpRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { HandUnderline } from "@/components/site/page-intro"
-import { OFFERS } from "@/components/site/services-page"
+import { BUSINESS_SERVICES } from "@/components/site/services-page"
 import { Reveal } from "@/components/site/reveal"
+import { RealEstateBand } from "@/components/site/real-estate-band"
 import { useTranslation } from "@/hooks/use-translation"
 
 export default function HomePage() {
@@ -37,12 +38,12 @@ export default function HomePage() {
         <div className="mx-auto max-w-site px-page">
           <p className="eyebrow eyebrow-dark mb-10">{t("home_lv_where_eyebrow")}</p>
           <div className="grid gap-6 md:grid-cols-2">
-            {OFFERS.map((offer, index) => (
-              <Reveal key={offer.id} delay={index * 80}>
+            {BUSINESS_SERVICES.map((service, index) => (
+              <Reveal key={service.id} delay={index * 80}>
               <article className="surface-card h-full p-8 md:p-10">
                 <p className="font-display text-lg font-bold text-primary">{String(index + 1).padStart(2, "0")}</p>
-                <h2 className="mt-6 text-card-title">{t(`services_lv_${offer.id}_title`)}</h2>
-                <p className="mt-4 text-ink-soft">{t(`services_lv_${offer.id}_summary`)}</p>
+                <h2 className="mt-6 text-card-title">{t(`services_biz_${service.id}_title`)}</h2>
+                <p className="mt-4 text-ink-soft">{t(`services_biz_${service.id}_summary`)}</p>
               </article>
               </Reveal>
             ))}
@@ -52,6 +53,7 @@ export default function HomePage() {
               {t("home_lv_see_services")} <ArrowUpRight aria-hidden="true" />
             </Link>
           </div>
+          <RealEstateBand className="mt-12" />
         </div>
       </section>
 

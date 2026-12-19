@@ -7,9 +7,18 @@ import { PageIntro } from "@/components/site/page-intro"
 import { Reveal } from "@/components/site/reveal"
 import { useTranslation } from "@/hooks/use-translation"
 
+// Real estate offers (shown on the real estate page)
 export const OFFERS = [
   { id: "offer1", includes: 6 },
   { id: "offer2", includes: 5 },
+] as const
+
+// Services for businesses in general (home and services page)
+export const BUSINESS_SERVICES = [
+  { id: "svc1", includes: 5 },
+  { id: "svc2", includes: 4 },
+  { id: "svc3", includes: 4 },
+  { id: "svc4", includes: 0 }, // "Inclui" items still to be confirmed
 ] as const
 
 export default function ServicesPage() {

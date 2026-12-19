@@ -259,6 +259,16 @@
   "services_lv_offer2_inc5": "Training in processes and sales",
   "services_lv_offer1_summary": "Commercial management starts before the first sale. From product positioning to the deed.",
   "services_lv_offer2_summary": "People who sell shouldn't spend the day on paperwork. Contracts, processes and closings, organised.",
+  "services_biz_svc1_title": "Accounting workflow",
+  "services_biz_svc1_summary": "Invoices, payments and month-end close, organised for your accountant.",
+  "services_biz_svc2_title": "HR admin support",
+  "services_biz_svc2_summary": "Expense claims, mileage logs, joiners and leavers, and payroll preparation.",
+  "services_biz_svc3_title": "Contract management",
+  "services_biz_svc3_summary": "Templates, active contracts and renewal dates, kept on track.",
+  "services_biz_svc4_title": "Project management",
+  "services_biz_svc4_summary": "Planning, deadlines and owners set, and followed through to the end.",
+  "realestate_band_question": "Working in real estate?",
+  "realestate_band_link": "We have a page for developers, agencies and consultants.",
 
   "cta_talk_to_us": "Talk to us",
   "nav_home": "Home",
@@ -282,18 +292,18 @@
   "home_lv_hero_pre": "The consultancy that handles the ",
   "home_lv_hero_word": "boring",
   "home_lv_hero_post": " work, so you can focus on your business.",
-  "home_lv_hero_lead": "For property developers, agencies and real estate consultants. We structure processes, teams and contracts, and see the work through.",
+  "home_lv_hero_lead": "For businesses that want their back-office in order, every month. We structure processes, teams and contracts, and see the work through.",
   "home_lv_where_eyebrow": "Where we step in",
   "home_lv_see_services": "See our services",
   "home_lv_about_eyebrow": "About us",
-  "home_lv_about_title": "We know the business from both sides.",
-  "home_lv_about_p1": "We are a business consultancy. We have worked with developers, agencies and consultants since 2017.",
-  "home_lv_about_p2": "We add experience to what each of them has already built: the commercial structure, the processes and the back-office.",
+  "home_lv_about_title": "We handle what always gets left for later.",
+  "home_lv_about_p1": "We are a business consultancy. We have worked in operations, processes and back-office since 2017, first in real estate and today with businesses in several sectors.",
+  "home_lv_about_p2": "We add experience to what each business has already built: the processes, the team and the back-office.",
   "home_lv_about_tagline": "Direct. Practical. Straight to the point.",
   "home_lv_founder_eyebrow": "Founder",
   "home_lv_founder_quote": "“I like the work nobody wants to do. That's where a business either works or doesn't.”",
-  "home_lv_founder_role": "Founder of The Boring Work",
-  "home_lv_founder_alt": "Rita Barrela, founder of The Boring Work"
+  "home_lv_founder_role": "Founder and Fractional COO",
+  "home_lv_founder_alt": "Rita Barrela, founder and Fractional COO of The Boring Work"
 
 
 }

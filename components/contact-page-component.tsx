@@ -67,8 +67,7 @@ export default function ContactPage() {
           </aside>
 
           <div className="surface-card p-6 md:p-10">
-            <h2 className="text-statement">{t("contact_page_form_title")}</h2>
-            <p className="mb-8 mt-3 text-ink-soft">{t("contact_page_form_description")}</p>
+            <h2 className="mb-8 text-statement">{t("contact_page_form_title")}</h2>
             <ContactForm />
           </div>
         </div>

@@ -1,14 +1,14 @@
+import type { Metadata } from "next"
 import TermsComponent from "@/components/terms";
 
-export const metadata = {
-  title: "Termos e Condições | The Boring Work - Consultoria Empresarial",
-  description:
-    "Fazemos o trabalho chato para que se possa focar no mais importante: a sua empresa. Especialistas em estruturação e crescimento de PMEs.",
-  robots: {
-    index: true,
-    follow: true,
-  },
-};
+// Title per language; the description comes from the layout, in the page's language
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params
+  return {
+    title: lang === "en" ? "Terms and Conditions" : "Termos e Condições",
+    robots: { index: true, follow: true },
+  }
+}
 
 export default function TermsPage() {
   return (

@@ -1,13 +1,10 @@
+import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/metadata"
 import ContactSection from "@/components/contact-page-component";
 
-export const metadata = {
-  title: "Contactos | The Boring Work - Consultoria Empresarial",
-  description:
-    "Fazemos o trabalho chato para que se possa focar no mais importante: a sua empresa. Especialistas em estruturação e crescimento de PMEs.",
-    robots: {
-    index: true,
-    follow: true,
-  }
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params
+  return pageMetadata("contact", lang)
 }
 
 export default function ContactPage() {

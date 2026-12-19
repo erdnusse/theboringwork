@@ -25,7 +25,7 @@ export const BUSINESS_SERVICES = [
 type OfferItem = { readonly id: string; readonly includes: number }
 
 // Cards with "Para quem" and "Inclui" (services page and real estate page)
-export function OfferCards({ items, prefix }: { items: readonly OfferItem[]; prefix: string }) {
+export function OfferCards({ items, prefix, showSummary = false }: { items: readonly OfferItem[]; prefix: string; showSummary?: boolean }) {
   const { t } = useTranslation()
 
   return (
@@ -36,6 +36,7 @@ export function OfferCards({ items, prefix }: { items: readonly OfferItem[]; pre
           <article className="surface-card h-full p-8 md:p-10">
             <p className="font-display text-lg font-bold text-primary">{String(index + 1).padStart(2, "0")}</p>
             <h2 className="mt-6 text-card-title">{t(`${prefix}_${offer.id}_title`)}</h2>
+            {showSummary ? <p className="mt-4 text-ink-soft">{t(`${prefix}_${offer.id}_summary`)}</p> : null}
             <p className="eyebrow eyebrow-dark mt-8">{t("services_lv_who_label")}</p>
             <p className="mt-3 text-ink-soft">{t(`${prefix}_${offer.id}_who`)}</p>
             <p className="eyebrow eyebrow-dark mt-8">{t("services_lv_includes_label")}</p>

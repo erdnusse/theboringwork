@@ -4,7 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Facebook, Instagram, Linkedin } from "lucide-react"
 import { useTranslation } from "@/hooks/use-translation"
-import { CONTACT_EMAIL, SOCIAL } from "@/lib/site"
+import { CONTACT_EMAIL, SOCIAL, realEstatePath } from "@/lib/site"
 import { openCookieSettings } from "@/lib/cookie-consent"
 
 const socialLink =
@@ -48,6 +48,7 @@ export default function SiteFooter() {
               <ul className="mt-3">
                 <li><Link href={`/${lang}`} className={columnLink}>{t("nav_home")}</Link></li>
                 <li><Link href={`/${lang}/services`} className={columnLink}>{t("nav_services")}</Link></li>
+                <li><Link href={realEstatePath(lang)} className={columnLink}>{t("nav_real_estate")}</Link></li>
                 <li><Link href={`/${lang}/contact`} className={columnLink}>{t("nav_contact")}</Link></li>
               </ul>
             </div>

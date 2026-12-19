@@ -8,6 +8,7 @@ import { useState } from "react"
 import { Button } from "@/components/ui/button"
 import { useLanguage } from "@/context/LanguageProvider"
 import { useTranslation } from "@/hooks/use-translation"
+import { realEstatePath } from "@/lib/site"
 
 export default function SiteHeader() {
   const { t, lang } = useTranslation()
@@ -18,6 +19,7 @@ export default function SiteHeader() {
   const navItems = [
     { href: `/${lang}`, label: t("nav_home") },
     { href: `/${lang}/services`, label: t("nav_services") },
+    { href: realEstatePath(lang), label: t("nav_real_estate") },
     { href: `/${lang}/contact`, label: t("nav_contact") },
   ]
 

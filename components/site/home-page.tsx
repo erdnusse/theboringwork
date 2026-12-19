@@ -39,7 +39,11 @@ export default function HomePage() {
           <p className="eyebrow eyebrow-dark mb-10">{t("home_lv_where_eyebrow")}</p>
           <div className="grid gap-6 md:grid-cols-2">
             {BUSINESS_SERVICES.map((service, index) => (
-              <Reveal key={service.id} delay={index * 80}>
+              <Reveal
+                key={service.id}
+                delay={index * 80}
+                className={BUSINESS_SERVICES.length % 2 === 1 && index === BUSINESS_SERVICES.length - 1 ? "md:col-span-2" : undefined}
+              >
               <Link
                 href={`/${lang}/services`}
                 className="group surface-card flex h-full flex-col p-8 transition-transform duration-300 hover:-translate-y-1 md:p-10"
@@ -52,7 +56,7 @@ export default function HomePage() {
                     {String(index + 1).padStart(2, "0")}
                   </span>
                   <span
-                    className="flex size-11 shrink-0 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-300 group-hover:bg-lime group-hover:text-lime-foreground"
+                    className="flex size-11 shrink-0 items-center justify-center rounded-full bg-lime text-lime-foreground transition-transform duration-300 group-hover:rotate-45"
                     aria-hidden="true"
                   >
                     <ArrowUpRight className="size-5" />

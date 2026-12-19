@@ -30,14 +30,14 @@ const PAGES: Record<PageKey, Record<Lang, { title: string; description: string }
   },
   services: {
     pt: {
-      title: "Serviços · The Boring Work",
+      title: "Serviços · Consultoria operacional e Fractional COO · The Boring Work",
       description:
-        "Circuito da contabilidade, apoio administrativo de RH, gestão contratual e gestão de projetos para empresas. Organizamos os processos e acompanhamos a execução.",
+        "Circuito da contabilidade, apoio administrativo de RH, gestão contratual, gestão de projetos e Fractional COO, o COO externo para empresas que cresceram depressa.",
     },
     en: {
-      title: "Services · The Boring Work",
+      title: "Services · Operations consulting and Fractional COO · The Boring Work",
       description:
-        "Accounting workflow, HR admin support, contract management and project management for businesses. We organise the processes and see the work through.",
+        "Accounting workflow, HR admin support, contract management, project management and Fractional COO, the external COO for businesses that grew fast.",
     },
   },
   realEstate: {

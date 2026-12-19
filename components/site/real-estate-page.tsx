@@ -4,7 +4,7 @@ import Image from "next/image"
 import { Check } from "lucide-react"
 import { useEffect, useRef } from "react"
 import { HandUnderline } from "@/components/site/page-intro"
-import { NextStep, OFFERS } from "@/components/site/services-page"
+import { Faq, NextStep, OFFERS } from "@/components/site/services-page"
 import { Reveal } from "@/components/site/reveal"
 import { useTranslation } from "@/hooks/use-translation"
 
@@ -121,6 +121,8 @@ export default function RealEstatePage() {
           ))}
         </div>
       </section>
+
+      <Faq prefix="realestate_faq" count={6} />
 
       <NextStep />
     </main>

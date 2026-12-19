@@ -80,12 +80,12 @@ export function OfferCards({ items, prefix }: { items: readonly OfferItem[]; pre
   )
 }
 
-// Frequently asked questions, with structured data for search engines
-export function ServicesFaq() {
+// Frequently asked questions (services and real estate pages), with structured data for search engines
+export function Faq({ prefix, count }: { prefix: string; count: number }) {
   const { t } = useTranslation()
-  const items = Array.from({ length: FAQ_COUNT }, (_, i) => ({
-    question: t(`services_faq_q${i + 1}`),
-    answer: t(`services_faq_a${i + 1}`),
+  const items = Array.from({ length: count }, (_, i) => ({
+    question: t(`${prefix}_q${i + 1}`),
+    answer: t(`${prefix}_a${i + 1}`),
   }))
   const structuredData = {
     "@context": "https://schema.org",
@@ -163,7 +163,7 @@ export default function ServicesPage() {
 
       <OfferCards items={BUSINESS_SERVICES} prefix="services_biz" />
 
-      <ServicesFaq />
+      <Faq prefix="services_faq" count={FAQ_COUNT} />
 
       <NextStep />
 

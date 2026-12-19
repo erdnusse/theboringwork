@@ -20,7 +20,7 @@ const PAGES: Record<PageKey, Record<Lang, { title: string; description: string }
     pt: {
       title: "The Boring Work · Consultoria de gestão e back-office para empresas",
       description:
-        "Tratamos do trabalho chato, para que se concentre no seu negócio. Contabilidade, RH, contratos, gestão de projetos e Fractional COO para empresas.",
+        "Tratamos do trabalho chato, para que se concentre no seu negócio. Contabilidade, RH, contratos, gestão de projetos e gestão operacional para empresas.",
     },
     en: {
       title: "The Boring Work · Management and back-office consultancy for businesses",

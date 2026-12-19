@@ -58,6 +58,11 @@ export default function SiteFooter() {
                 <li>
                   <a href={`mailto:${CONTACT_EMAIL}`} className={`${columnLink} break-all`}>{CONTACT_EMAIL}</a>
                 </li>
+                <li>
+                  <a href={`tel:${t("contact_page_phone_value").replace(/[^+\d]/g, "")}`} className={columnLink}>
+                    {t("contact_page_phone_value")}
+                  </a>
+                </li>
               </ul>
             </div>
           </div>

@@ -2,7 +2,7 @@
 
 import { Facebook, Instagram, Linkedin } from "lucide-react"
 import ContactForm from "@/components/contact-form"
-import { PageIntro } from "@/components/site/page-intro"
+import { HandUnderline, PageIntro } from "@/components/site/page-intro"
 import { useTranslation } from "@/hooks/use-translation"
 import { CONTACT_EMAIL, SOCIAL } from "@/lib/site"
 
@@ -18,7 +18,19 @@ export default function ContactPage() {
 
   return (
     <main>
-      <PageIntro eyebrow={t("nav_contact")} title={t("contact_page_title")}>
+      <PageIntro
+        eyebrow={t("nav_contact")}
+        title={
+          <>
+            {t("contact_page_title_pre")}
+            <span className="relative inline-block text-lime">
+              {t("contact_page_title_word")}
+              <HandUnderline animated />
+            </span>
+            {t("contact_page_title_post")}
+          </>
+        }
+      >
         {t("contact_page_description")}
       </PageIntro>
 
@@ -55,8 +67,7 @@ export default function ContactPage() {
           </aside>
 
           <div className="surface-card p-6 md:p-10">
-            <h2 className="text-statement">{t("contact_page_form_title")}</h2>
-            <p className="mb-8 mt-3 text-ink-soft">{t("contact_page_form_description")}</p>
+            <h2 className="mb-8 text-statement">{t("contact_page_form_title")}</h2>
             <ContactForm />
           </div>
         </div>

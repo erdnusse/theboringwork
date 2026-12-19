@@ -25,6 +25,14 @@ export default clerkMiddleware(async (auth, req) => {
     return NextResponse.redirect(url)
   }
 
+  // Real estate page has one URL per language: /pt/imobiliario and /en/real-estate
+  const realEstateSlug = parts[0] === 'en' ? 'real-estate' : 'imobiliario'
+  if ((parts[1] === 'imobiliario' || parts[1] === 'real-estate') && parts[1] !== realEstateSlug) {
+    const url = req.nextUrl.clone()
+    url.pathname = `/${parts[0]}/${realEstateSlug}`
+    return NextResponse.redirect(url)
+  }
+
   // Clerk auth for protected routes
   if (isProtectedRoute(req)) await auth.protect()
   // Continue

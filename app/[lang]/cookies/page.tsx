@@ -1,12 +1,12 @@
+import type { Metadata } from "next"
 import CookiesComponent from "@/components/cookies";
 
-export const metadata = {
-  title: "Cookies | The Boring Work - Consultoria Empresarial",
-  description:
-    "Fazemos o trabalho chato para que se possa focar no mais importante: a sua empresa. Especialistas em estruturação e crescimento de PMEs.",
-    robots: {
-    index: true,
-    follow: true,
+// Title per language; the description comes from the layout, in the page's language
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params
+  return {
+    title: lang === "en" ? "Cookies" : "Cookies",
+    robots: { index: true, follow: true },
   }
 }
 

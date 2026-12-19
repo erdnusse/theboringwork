@@ -4,7 +4,7 @@ import Image from "next/image"
 import Link from "next/link"
 import { Facebook, Instagram, Linkedin } from "lucide-react"
 import { useTranslation } from "@/hooks/use-translation"
-import { CONTACT_EMAIL, SOCIAL } from "@/lib/site"
+import { CONTACT_EMAIL, SOCIAL, realEstatePath } from "@/lib/site"
 import { openCookieSettings } from "@/lib/cookie-consent"
 
 const socialLink =
@@ -26,7 +26,7 @@ export default function SiteFooter() {
               alt="the BOR!NG WORK"
               width={2208}
               height={933}
-              className="h-10 w-auto self-start"
+              className="h-14 w-auto self-start md:h-20"
             />
             <p className="max-w-sm text-cream-soft">{t("footer_tagline")}</p>
             <nav className="-ml-1 flex items-center gap-2" aria-label={t("footer_social_nav")}>
@@ -48,6 +48,7 @@ export default function SiteFooter() {
               <ul className="mt-3">
                 <li><Link href={`/${lang}`} className={columnLink}>{t("nav_home")}</Link></li>
                 <li><Link href={`/${lang}/services`} className={columnLink}>{t("nav_services")}</Link></li>
+                <li><Link href={realEstatePath(lang)} className={columnLink}>{t("nav_real_estate")}</Link></li>
                 <li><Link href={`/${lang}/contact`} className={columnLink}>{t("nav_contact")}</Link></li>
               </ul>
             </div>
@@ -56,6 +57,11 @@ export default function SiteFooter() {
               <ul className="mt-3">
                 <li>
                   <a href={`mailto:${CONTACT_EMAIL}`} className={`${columnLink} break-all`}>{CONTACT_EMAIL}</a>
+                </li>
+                <li>
+                  <a href={`tel:${t("contact_page_phone_value").replace(/[^+\d]/g, "")}`} className={columnLink}>
+                    {t("contact_page_phone_value")}
+                  </a>
                 </li>
               </ul>
             </div>

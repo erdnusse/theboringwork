@@ -1,13 +1,10 @@
+import type { Metadata } from "next"
+import { pageMetadata } from "@/lib/metadata"
 import ServicesPage from "@/components/site/services-page"
 
-export const metadata = {
-  title: "Serviços | The Boring Work - Consultoria Empresarial",
-  description:
-    "Gestão comercial para promotores e back-office para agências e consultores. Desenhamos a estrutura, organizamos os processos e acompanhamos a execução.",
-  robots: {
-    index: true,
-    follow: true,
-  },
+export async function generateMetadata({ params }: { params: Promise<{ lang: string }> }): Promise<Metadata> {
+  const { lang } = await params
+  return pageMetadata("services", lang)
 }
 
 export default function Services() {

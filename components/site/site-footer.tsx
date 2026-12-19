@@ -26,7 +26,7 @@ export default function SiteFooter() {
               alt="the BOR!NG WORK"
               width={2208}
               height={933}
-              className="h-10 w-auto self-start"
+              className="h-14 w-auto self-start md:h-20"
             />
             <p className="max-w-sm text-cream-soft">{t("footer_tagline")}</p>
             <nav className="-ml-1 flex items-center gap-2" aria-label={t("footer_social_nav")}>
